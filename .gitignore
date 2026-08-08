@@ -1,0 +1,15 @@
+# IDEA配置
+.idea/
+*.iml
+*.iws
+*.log
+
+# Java SpringBoot编译输出
+target/
+
+# 前端（如果有vue）
+node_modules/
+dist/
+
+# 系统文件
+.DS_Store
