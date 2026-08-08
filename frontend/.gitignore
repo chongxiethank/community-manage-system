@@ -1,0 +1,21 @@
+# Java后端
+backend/target/
+backend/.idea/
+backend/*.iml
+
+# Vue前端
+frontend/node_modules/
+frontend/dist/
+frontend/.idea/
+frontend/*.iml
+frontend/.vite/
+
+# IDEA全局
+.idea/
+*.iml
+*.iws
+*.local
+
+# 系统文件
+.DS_Store
+Thumbs.db
